@@ -15,6 +15,12 @@ Enter the ip address of your Switch. Click on "Attach to" if the button turn gre
 
 Drag and drop the address into the target box, click on "Dump Ptr" button, wait until "Receive Size" box turn green, click on "Reset and Search"
 
+![image](https://user-images.githubusercontent.com/68505331/223647787-3227ff93-cf35-4a9d-8f02-4e0e58289b33.png)
+
+Use the "Export to Bookmark export file" then the "Upload Bookmark Export File" to push the results to Switch.
+
+Go EdiZon SE or Breeze to import the results into Switch. Test them and if it is good, finally use the "bookmark to cheat" button to create the cheat code
+
 
 
 
