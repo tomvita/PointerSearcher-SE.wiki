@@ -19,7 +19,7 @@ Drag and drop the address into the target box, click on "Dump Ptr" button, wait 
 
 Use the "Export to Bookmark export file" then the "Upload Bookmark Export File" to push the results to Switch.
 
-Go EdiZon SE or Breeze to import the results into Switch. Test them and if it is good, finally use the "bookmark to cheat" button to create the cheat code
+Go EdiZon SE or Breeze to import the results into Switch. Test them to see if you have a good one. Finally use the "bookmark to cheat" button to create the cheat code.
 
 
 
